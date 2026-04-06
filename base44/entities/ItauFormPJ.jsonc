@@ -1,0 +1,181 @@
+{
+  "name": "ItauFormPJ",
+  "type": "object",
+  "properties": {
+    "cnpj": {
+      "type": "string",
+      "title": "CNPJ"
+    },
+    "data_constituicao": {
+      "type": "string",
+      "title": "Data de Constitui\u00e7\u00e3o"
+    },
+    "ramo_atividade": {
+      "type": "string",
+      "title": "Ramo de Atividade"
+    },
+    "razao_social": {
+      "type": "string",
+      "title": "Raz\u00e3o Social"
+    },
+    "faturamento_mensal_12m": {
+      "type": "string",
+      "title": "Faturamento Mensal (\u00faltimos 12 meses)"
+    },
+    "valor_capital": {
+      "type": "string",
+      "title": "Valor Capital"
+    },
+    "atividade_principal_cnae": {
+      "type": "string",
+      "title": "Atividade Principal (CNAE)"
+    },
+    "natureza_juridica": {
+      "type": "string",
+      "title": "Natureza Jur\u00eddica"
+    },
+    "socio_nome": {
+      "type": "string",
+      "title": "Nome do S\u00f3cio"
+    },
+    "socio_cpf": {
+      "type": "string",
+      "title": "CPF do S\u00f3cio"
+    },
+    "socio_rg": {
+      "type": "string",
+      "title": "RG do S\u00f3cio"
+    },
+    "socio_data_emissao_rg": {
+      "type": "string",
+      "title": "Data de Emiss\u00e3o do RG"
+    },
+    "socio_orgao_expedidor": {
+      "type": "string",
+      "title": "\u00d3rg\u00e3o Expedidor"
+    },
+    "socio_data_nascimento": {
+      "type": "string",
+      "title": "Data de Nascimento do S\u00f3cio"
+    },
+    "socio_nome_pai": {
+      "type": "string",
+      "title": "Nome do Pai do S\u00f3cio (se ausente, informar 'Ausente')"
+    },
+    "socio_nome_mae": {
+      "type": "string",
+      "title": "Nome da M\u00e3e do S\u00f3cio"
+    },
+    "socio_data_entrada": {
+      "type": "string",
+      "title": "Data de Entrada como S\u00f3cio"
+    },
+    "socio_participacao": {
+      "type": "string",
+      "title": "Participa\u00e7\u00e3o do S\u00f3cio (%)"
+    },
+    "cep": {
+      "type": "string",
+      "title": "CEP"
+    },
+    "logradouro": {
+      "type": "string",
+      "title": "Logradouro"
+    },
+    "numero": {
+      "type": "string",
+      "title": "N\u00famero"
+    },
+    "complemento": {
+      "type": "string",
+      "title": "Complemento"
+    },
+    "bairro": {
+      "type": "string",
+      "title": "Bairro"
+    },
+    "estado": {
+      "type": "string",
+      "title": "Estado"
+    },
+    "cidade": {
+      "type": "string",
+      "title": "Cidade"
+    },
+    "possui_endereco_fiscal_exterior": {
+      "type": "string",
+      "title": "Possui endere\u00e7o fiscal no exterior?",
+      "enum": [
+        "Sim",
+        "N\u00e3o"
+      ]
+    },
+    "celular": {
+      "type": "string",
+      "title": "Celular com DDD"
+    },
+    "email": {
+      "type": "string",
+      "title": "E-mail"
+    },
+    "forma_pagamento": {
+      "type": "string",
+      "title": "Forma de Pagamento",
+      "enum": [
+        "Boleto",
+        "D\u00e9bito em Conta"
+      ]
+    },
+    "agencia": {
+      "type": "string",
+      "title": "Ag\u00eancia (se d\u00e9bito em conta)"
+    },
+    "conta_corrente": {
+      "type": "string",
+      "title": "Conta Corrente"
+    },
+    "digito_conta": {
+      "type": "string",
+      "title": "D\u00edgito da Conta"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "Novo",
+        "Em An\u00e1lise",
+        "Conclu\u00eddo"
+      ],
+      "default": "Novo"
+    }
+  },
+  "required": [
+    "cnpj",
+    "data_constituicao",
+    "ramo_atividade",
+    "razao_social",
+    "faturamento_mensal_12m",
+    "valor_capital",
+    "atividade_principal_cnae",
+    "natureza_juridica",
+    "socio_nome",
+    "socio_cpf",
+    "socio_rg",
+    "socio_data_emissao_rg",
+    "socio_orgao_expedidor",
+    "socio_data_nascimento",
+    "socio_nome_mae",
+    "socio_data_entrada",
+    "socio_participacao",
+    "cep",
+    "logradouro",
+    "numero",
+    "bairro",
+    "estado",
+    "cidade",
+    "possui_endereco_fiscal_exterior",
+    "celular",
+    "email",
+    "forma_pagamento"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "name": "PortoTransferencia",
+  "type": "object",
+  "properties": {
+    "grupo": {
+      "type": "string",
+      "title": "Grupo"
+    },
+    "cota": {
+      "type": "string",
+      "title": "Cota"
+    },
+    "cedente_nome": {
+      "type": "string",
+      "title": "Nome do Cedente"
+    },
+    "cedente_email": {
+      "type": "string",
+      "title": "E-mail do Cedente"
+    },
+    "cedente_telefone": {
+      "type": "string",
+      "title": "Telefone do Cedente"
+    },
+    "cedente_estado_civil": {
+      "type": "string",
+      "title": "Estado Civil do Cedente",
+      "enum": [
+        "Solteiro(a)",
+        "Casado(a)",
+        "Divorciado(a)",
+        "Vi\u00favo(a)"
+      ]
+    },
+    "cedente_doc_url": {
+      "type": "string",
+      "title": "Cedente - CNH ou RG (URL)"
+    },
+    "cedente_certidao_url": {
+      "type": "string",
+      "title": "Cedente - Certid\u00e3o de Nascimento/Casamento (URL)"
+    },
+    "cedente_conjuge_doc_url": {
+      "type": "string",
+      "title": "Cedente - CNH ou RG do C\u00f4njuge (URL)"
+    },
+    "cessionario_tipo": {
+      "type": "string",
+      "title": "Cession\u00e1rio - Pessoa F\u00edsica ou Jur\u00eddica",
+      "enum": [
+        "Pessoa F\u00edsica",
+        "Pessoa Jur\u00eddica"
+      ]
+    },
+    "cessionario_nome": {
+      "type": "string",
+      "title": "Cession\u00e1rio - Nome / Raz\u00e3o Social"
+    },
+    "cessionario_email": {
+      "type": "string",
+      "title": "Cession\u00e1rio - E-mail"
+    },
+    "cessionario_telefone": {
+      "type": "string",
+      "title": "Cession\u00e1rio - Telefone"
+    },
+    "cessionario_renda": {
+      "type": "string",
+      "title": "Cession\u00e1rio - Renda (PF)"
+    },
+    "cessionario_estado_civil": {
+      "type": "string",
+      "title": "Cession\u00e1rio - Estado Civil (PF)",
+      "enum": [
+        "Solteiro(a)",
+        "Casado(a)",
+        "Divorciado(a)",
+        "Vi\u00favo(a)"
+      ]
+    },
+    "cessionario_doc_url": {
+      "type": "string",
+      "title": "Cession\u00e1rio PF - CNH ou RG (URL)"
+    },
+    "cessionario_certidao_url": {
+      "type": "string",
+      "title": "Cession\u00e1rio PF - Certid\u00e3o Nascimento/Casamento (URL)"
+    },
+    "cessionario_conjuge_doc_url": {
+      "type": "string",
+      "title": "Cession\u00e1rio PF - CNH ou RG do C\u00f4njuge (URL)"
+    },
+    "cessionario_contrato_social_url": {
+      "type": "string",
+      "title": "Cession\u00e1rio PJ - Contrato Social (URL)"
+    },
+    "cessionario_comp_endereco_url": {
+      "type": "string",
+      "title": "Cession\u00e1rio PJ - Comprovante de Endere\u00e7o (URL)"
+    },
+    "cessionario_socio_nome": {
+      "type": "string",
+      "title": "Cession\u00e1rio PJ - Nome do S\u00f3cio"
+    },
+    "cessionario_socio_email": {
+      "type": "string",
+      "title": "Cession\u00e1rio PJ - E-mail do S\u00f3cio"
+    },
+    "cessionario_socio_telefone": {
+      "type": "string",
+      "title": "Cession\u00e1rio PJ - Telefone do S\u00f3cio"
+    },
+    "cessionario_socio_renda": {
+      "type": "string",
+      "title": "Cession\u00e1rio PJ - Renda do S\u00f3cio"
+    },
+    "cessionario_socio_rg_url": {
+      "type": "string",
+      "title": "Cession\u00e1rio PJ - RG do S\u00f3cio (URL)"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "Novo",
+        "Em An\u00e1lise",
+        "Conclu\u00eddo"
+      ],
+      "default": "Novo"
+    }
+  },
+  "required": [
+    "grupo",
+    "cota",
+    "cedente_nome",
+    "cedente_email",
+    "cedente_telefone",
+    "cessionario_tipo",
+    "cessionario_nome",
+    "cessionario_email",
+    "cessionario_telefone"
+  ]
+}

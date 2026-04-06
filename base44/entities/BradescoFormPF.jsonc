@@ -1,0 +1,149 @@
+{
+  "name": "BradescoFormPF",
+  "type": "object",
+  "properties": {
+    "cpf": {
+      "type": "string",
+      "title": "CPF"
+    },
+    "nome_completo": {
+      "type": "string",
+      "title": "Nome Completo"
+    },
+    "data_nascimento": {
+      "type": "string",
+      "title": "Data de Nascimento"
+    },
+    "nacionalidade": {
+      "type": "string",
+      "title": "Nacionalidade"
+    },
+    "nome_pai": {
+      "type": "string",
+      "title": "Nome do Pai (se ausente, informar 'Ausente')"
+    },
+    "nome_mae": {
+      "type": "string",
+      "title": "Nome da M\u00e3e"
+    },
+    "estado_civil": {
+      "type": "string",
+      "title": "Estado Civil",
+      "enum": [
+        "Solteiro(a)",
+        "Casado(a)",
+        "Divorciado(a)",
+        "Vi\u00favo(a)",
+        "Outros"
+      ]
+    },
+    "nome_conjuge": {
+      "type": "string",
+      "title": "Nome do C\u00f4njuge"
+    },
+    "cpf_conjuge": {
+      "type": "string",
+      "title": "CPF do C\u00f4njuge"
+    },
+    "data_nascimento_conjuge": {
+      "type": "string",
+      "title": "Data de Nascimento do C\u00f4njuge"
+    },
+    "nome_empresa": {
+      "type": "string",
+      "title": "Nome da Empresa onde Trabalha"
+    },
+    "data_admissao": {
+      "type": "string",
+      "title": "Data de Admiss\u00e3o"
+    },
+    "renda_mensal": {
+      "type": "string",
+      "title": "Renda Mensal"
+    },
+    "cep": {
+      "type": "string",
+      "title": "CEP"
+    },
+    "logradouro": {
+      "type": "string",
+      "title": "Logradouro"
+    },
+    "numero": {
+      "type": "string",
+      "title": "N\u00famero"
+    },
+    "complemento": {
+      "type": "string",
+      "title": "Complemento"
+    },
+    "bairro": {
+      "type": "string",
+      "title": "Bairro"
+    },
+    "cidade": {
+      "type": "string",
+      "title": "Cidade"
+    },
+    "estado": {
+      "type": "string",
+      "title": "Estado"
+    },
+    "tempo_residencia": {
+      "type": "string",
+      "title": "Tempo de Resid\u00eancia"
+    },
+    "email": {
+      "type": "string",
+      "title": "E-mail"
+    },
+    "celular": {
+      "type": "string",
+      "title": "Celular"
+    },
+    "forma_pagamento": {
+      "type": "string",
+      "title": "Forma de Pagamento"
+    },
+    "deseja_seguro": {
+      "type": "string",
+      "title": "Deseja Seguro?",
+      "enum": [
+        "Sim",
+        "N\u00e3o"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "Novo",
+        "Em An\u00e1lise",
+        "Conclu\u00eddo"
+      ],
+      "default": "Novo"
+    }
+  },
+  "required": [
+    "cpf",
+    "nome_completo",
+    "data_nascimento",
+    "nacionalidade",
+    "nome_mae",
+    "estado_civil",
+    "nome_empresa",
+    "data_admissao",
+    "renda_mensal",
+    "cep",
+    "logradouro",
+    "numero",
+    "bairro",
+    "cidade",
+    "estado",
+    "tempo_residencia",
+    "email",
+    "celular",
+    "forma_pagamento",
+    "deseja_seguro"
+  ]
+}

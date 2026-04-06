@@ -1,0 +1,190 @@
+{
+  "name": "PortoFormPF",
+  "type": "object",
+  "properties": {
+    "cpf": {
+      "type": "string",
+      "title": "CPF"
+    },
+    "nome_completo": {
+      "type": "string",
+      "title": "Nome Completo"
+    },
+    "data_nascimento": {
+      "type": "string",
+      "title": "Data de Nascimento"
+    },
+    "estado_civil": {
+      "type": "string",
+      "title": "Estado Civil",
+      "enum": [
+        "Solteiro(a)",
+        "Casado(a)",
+        "Divorciado(a)",
+        "Vi\u00favo(a)",
+        "Outros"
+      ]
+    },
+    "cpf_conjuge": {
+      "type": "string",
+      "title": "CPF do C\u00f4njuge"
+    },
+    "nome_conjuge": {
+      "type": "string",
+      "title": "Nome do C\u00f4njuge"
+    },
+    "email": {
+      "type": "string",
+      "title": "E-mail"
+    },
+    "telefone_celular": {
+      "type": "string",
+      "title": "Telefone Celular"
+    },
+    "tipo_documento": {
+      "type": "string",
+      "title": "Tipo de Documento",
+      "enum": [
+        "RG",
+        "CNH"
+      ]
+    },
+    "numero_documento": {
+      "type": "string",
+      "title": "N\u00famero do Documento"
+    },
+    "orgao_emissor": {
+      "type": "string",
+      "title": "\u00d3rg\u00e3o Emissor"
+    },
+    "data_emissao": {
+      "type": "string",
+      "title": "Data de Emiss\u00e3o"
+    },
+    "nacionalidade": {
+      "type": "string",
+      "title": "Nacionalidade"
+    },
+    "cidade_nascimento": {
+      "type": "string",
+      "title": "Cidade de Nascimento"
+    },
+    "nome_mae": {
+      "type": "string",
+      "title": "Nome da M\u00e3e"
+    },
+    "remuneracao": {
+      "type": "string",
+      "title": "Remunera\u00e7\u00e3o"
+    },
+    "profissao": {
+      "type": "string",
+      "title": "Profiss\u00e3o"
+    },
+    "cep": {
+      "type": "string",
+      "title": "CEP"
+    },
+    "tipo_logradouro": {
+      "type": "string",
+      "title": "Tipo de Logradouro"
+    },
+    "endereco": {
+      "type": "string",
+      "title": "Endere\u00e7o"
+    },
+    "numero": {
+      "type": "string",
+      "title": "N\u00famero"
+    },
+    "complemento": {
+      "type": "string",
+      "title": "Complemento"
+    },
+    "bairro": {
+      "type": "string",
+      "title": "Bairro"
+    },
+    "cidade": {
+      "type": "string",
+      "title": "Cidade"
+    },
+    "estado": {
+      "type": "string",
+      "title": "Estado"
+    },
+    "forma_pagamento": {
+      "type": "string",
+      "title": "Forma de Pagamento",
+      "enum": [
+        "Boleto",
+        "Cart\u00e3o de Cr\u00e9dito",
+        "Cart\u00e3o Porto"
+      ]
+    },
+    "nome_banco": {
+      "type": "string",
+      "title": "Nome do Banco"
+    },
+    "agencia": {
+      "type": "string",
+      "title": "Ag\u00eancia"
+    },
+    "conta_corrente": {
+      "type": "string",
+      "title": "Conta Corrente"
+    },
+    "digito_conta": {
+      "type": "string",
+      "title": "D\u00edgito da Conta"
+    },
+    "deseja_seguro": {
+      "type": "string",
+      "title": "Deseja Seguro?",
+      "enum": [
+        "Sim",
+        "N\u00e3o"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "Novo",
+        "Em An\u00e1lise",
+        "Conclu\u00eddo"
+      ],
+      "default": "Novo"
+    }
+  },
+  "required": [
+    "cpf",
+    "nome_completo",
+    "data_nascimento",
+    "estado_civil",
+    "email",
+    "telefone_celular",
+    "tipo_documento",
+    "numero_documento",
+    "orgao_emissor",
+    "data_emissao",
+    "nacionalidade",
+    "cidade_nascimento",
+    "nome_mae",
+    "remuneracao",
+    "profissao",
+    "cep",
+    "tipo_logradouro",
+    "endereco",
+    "numero",
+    "bairro",
+    "cidade",
+    "estado",
+    "forma_pagamento",
+    "nome_banco",
+    "agencia",
+    "conta_corrente",
+    "digito_conta",
+    "deseja_seguro"
+  ]
+}

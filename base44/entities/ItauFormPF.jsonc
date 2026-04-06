@@ -1,0 +1,180 @@
+{
+  "name": "ItauFormPF",
+  "type": "object",
+  "properties": {
+    "cpf": {
+      "type": "string",
+      "title": "CPF"
+    },
+    "nome_completo": {
+      "type": "string",
+      "title": "Nome Completo"
+    },
+    "data_nascimento": {
+      "type": "string",
+      "title": "Data de Nascimento"
+    },
+    "tipo_documento": {
+      "type": "string",
+      "title": "Tipo de Documento",
+      "enum": [
+        "RG",
+        "CNH"
+      ]
+    },
+    "numero_documento": {
+      "type": "string",
+      "title": "N\u00famero do Documento"
+    },
+    "data_emissao": {
+      "type": "string",
+      "title": "Data de Emiss\u00e3o"
+    },
+    "orgao_expedidor": {
+      "type": "string",
+      "title": "\u00d3rg\u00e3o Expedidor"
+    },
+    "sexo": {
+      "type": "string",
+      "title": "Sexo",
+      "enum": [
+        "Masculino",
+        "Feminino"
+      ]
+    },
+    "nacionalidade": {
+      "type": "string",
+      "title": "Nacionalidade"
+    },
+    "estado_civil": {
+      "type": "string",
+      "title": "Estado Civil",
+      "enum": [
+        "Solteiro(a)",
+        "Casado(a)",
+        "Divorciado(a)",
+        "Vi\u00favo(a)",
+        "Outros"
+      ]
+    },
+    "nome_conjuge": {
+      "type": "string",
+      "title": "Nome Completo do C\u00f4njuge"
+    },
+    "cpf_conjuge": {
+      "type": "string",
+      "title": "CPF do C\u00f4njuge"
+    },
+    "data_nascimento_conjuge": {
+      "type": "string",
+      "title": "Data de Nascimento do C\u00f4njuge"
+    },
+    "cep": {
+      "type": "string",
+      "title": "CEP"
+    },
+    "tipo_residencia": {
+      "type": "string",
+      "title": "Tipo de Resid\u00eancia"
+    },
+    "logradouro": {
+      "type": "string",
+      "title": "Logradouro"
+    },
+    "numero": {
+      "type": "string",
+      "title": "N\u00famero"
+    },
+    "complemento": {
+      "type": "string",
+      "title": "Complemento"
+    },
+    "bairro": {
+      "type": "string",
+      "title": "Bairro"
+    },
+    "estado": {
+      "type": "string",
+      "title": "Estado"
+    },
+    "cidade": {
+      "type": "string",
+      "title": "Cidade"
+    },
+    "celular": {
+      "type": "string",
+      "title": "Celular com DDD"
+    },
+    "email": {
+      "type": "string",
+      "title": "E-mail"
+    },
+    "profissao": {
+      "type": "string",
+      "title": "Profiss\u00e3o"
+    },
+    "renda_mensal": {
+      "type": "string",
+      "title": "Renda Mensal"
+    },
+    "patrimonio": {
+      "type": "string",
+      "title": "Patrim\u00f4nio"
+    },
+    "forma_pagamento": {
+      "type": "string",
+      "title": "Forma de Pagamento",
+      "enum": [
+        "Boleto",
+        "D\u00e9bito em Conta"
+      ]
+    },
+    "agencia": {
+      "type": "string",
+      "title": "Ag\u00eancia (se d\u00e9bito em conta)"
+    },
+    "conta_corrente": {
+      "type": "string",
+      "title": "Conta Corrente"
+    },
+    "digito_conta": {
+      "type": "string",
+      "title": "D\u00edgito da Conta"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "Novo",
+        "Em An\u00e1lise",
+        "Conclu\u00eddo"
+      ],
+      "default": "Novo"
+    }
+  },
+  "required": [
+    "cpf",
+    "nome_completo",
+    "data_nascimento",
+    "tipo_documento",
+    "numero_documento",
+    "data_emissao",
+    "orgao_expedidor",
+    "sexo",
+    "nacionalidade",
+    "estado_civil",
+    "cep",
+    "tipo_residencia",
+    "logradouro",
+    "numero",
+    "bairro",
+    "estado",
+    "cidade",
+    "celular",
+    "email",
+    "profissao",
+    "renda_mensal",
+    "patrimonio",
+    "forma_pagamento"
+  ]
+}
